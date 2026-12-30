@@ -1,0 +1,6 @@
+{
+  "name": "Job Alerts",
+  "description": "Marathi and English job alerts app for browsing latest government, banking, railway, police, and IT recruitment updates, saving bookmarks, and tracking applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

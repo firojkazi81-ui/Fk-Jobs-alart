@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">Job Alerts</string>
+    <string name="header_title_mr">नवीन जॉब अपडेट्स</string>
+    <string name="header_subtitle_en">Job Alerts</string>
+
+    <string name="nav_home">अपडेट्स</string>
+    <string name="nav_saved">जतन केलेले</string>
+    <string name="nav_alerts">सूचना</string>
+
+    <string name="search_hint">पद, संस्था किंवा ठिकाण शोधा…</string>
+    <string name="filter_all">सर्व</string>
+    <string name="stats_total">एकूण भरती</string>
+    <string name="stats_new">नवीन</string>
+    <string name="stats_closing">लवकरच बंद</string>
+
+    <string name="badge_new">नवीन</string>
+    <string name="badge_urgent">तातडीचे</string>
+    <string name="badge_applied">अर्ज केला</string>
+    <string name="badge_custom">वैयक्तिक</string>
+
+    <string name="saved_tab_bookmarks">जतन केलेले</string>
+    <string name="saved_tab_applied">अर्ज केलेले</string>
+    <string name="empty_saved_title">अद्याप कोणताही जॉब जतन केलेला नाही</string>
+    <string name="empty_saved_subtitle">कोणत्याही भरतीवरील बुकमार्क आयकॉनवर टॅप करून ती नंतर पाहण्यासाठी येथे जतन करा.</string>
+    <string name="empty_applied_title">अद्याप अर्जांची नोंद नाही</string>
+    <string name="empty_applied_subtitle">तुम्ही अर्ज केलेल्या भरतींची नोंद ठेवून प्रगती सहज ट्रॅक करा.</string>
+    <string name="empty_search_title">शोध जुळला नाही</string>
+    <string name="empty_search_subtitle">वेगळा कीवर्ड वापरा किंवा श्रेणी फिल्टर बदलून पुन्हा प्रयत्न करा.</string>
+
+    <string name="detail_back_desc">मागे जा</string>
+    <string name="detail_share_desc">शेअर करा</string>
+    <string name="detail_bookmark_desc">बुकमार्क करा</string>
+    <string name="detail_delete_desc">काढून टाका</string>
+    <string name="detail_mark_applied">अर्ज केला म्हणून नोंदवा</string>
+    <string name="detail_applied_done">अर्ज नोंदवला आहे</string>
+    <string name="detail_official_portal">अधिकृत पोर्टल</string>
+    <string name="detail_share_btn">शेअर करा</string>
+
+    <string name="detail_section_overview">भरती तपशील</string>
+    <string name="detail_section_eligibility">पात्रता व वयोमर्यादा</string>
+    <string name="detail_section_dates">महत्वाच्या तारखा</string>
+    <string name="detail_section_selection">निवड प्रक्रिया</string>
+    <string name="detail_section_documents">आवश्यक कागदपत्रे</string>
+    <string name="detail_section_notes">अतिरिक्त माहिती</string>
+
+    <string name="label_vacancies">एकूण पदे</string>
+    <string name="label_location">ठिकाण</string>
+    <string name="label_salary">वेतन श्रेणी</string>
+    <string name="label_fee">अर्ज शुल्क</string>
+    <string name="label_age_limit">वयोमर्यादा</string>
+    <string name="label_qualification">शैक्षणिक पात्रता</string>
+    <string name="label_posted_date">प्रसिद्ध दिनांक</string>
+    <string name="label_last_date">अंतिम दिनांक</string>
+
+    <string name="add_alert_fab_desc">नवीन जॉब अलर्ट जोडा</string>
+    <string name="add_alert_title">नवीन जॉब अलर्ट जोडा</string>
+    <string name="add_alert_field_title">पदाचे नाव *</string>
+    <string name="add_alert_field_org">संस्था / विभाग *</string>
+    <string name="add_alert_field_posts">एकूण पदे</string>
+    <string name="add_alert_field_qualification">पात्रता</string>
+    <string name="add_alert_field_location">ठिकाण</string>
+    <string name="add_alert_field_last_date">अंतिम तारीख (उदा. १५ फेब्रुवारी २०२७)</string>
+    <string name="add_alert_field_salary">वेतन / पगार</string>
+    <string name="add_alert_field_notes">अतिरिक्त सूचना</string>
+    <string name="add_alert_save">जतन करा</string>
+    <string name="add_alert_cancel">रद्द करा</string>
+
+    <string name="alerts_title">सूचना व प्राधान्ये</string>
+    <string name="alerts_subtitle">तुमच्या पसंतीच्या श्रेणी निवडा आणि स्मरणपत्रे व्यवस्थापित करा.</string>
+    <string name="alerts_categories_header">श्रेणी सूचना</string>
+    <string name="alerts_general_header">सामान्य सेटिंग्ज</string>
+    <string name="alerts_deadline_reminder">अंतिम तारीख स्मरणपत्रे</string>
+    <string name="alerts_deadline_reminder_desc">बंद होण्यापूर्वी ३ दिवस आधी हायलाइट करा</string>
+    <string name="alerts_show_english">इंग्रजी उपशीर्षके दाखवा</string>
+    <string name="alerts_show_english_desc">मराठी शीर्षकासोबत इंग्रजी नाव दाखवा</string>
+    <string name="alerts_mark_all_read">सर्व वाचलेले म्हणून चिन्हांकित करा</string>
+    <string name="alerts_reset_samples">नमुना अपडेट्स पुन्हा लोड करा</string>
+    <string name="alerts_local_note">सर्व जॉब अपडेट्स व तुमचे वैयक्तिक अलर्ट तुमच्या डिव्हाइसवर सुरक्षितपणे जतन केले जातात. नमुना भरती यादी Offline उपलब्ध आहे; अंतिम अर्जापूर्वी अधिकृत संकेतस्थळावरून माहिती तपासून घ्या.</string>
+
+    <string name="refresh_desc">अद्ययावत करा</string>
+    <string name="refresh_done">सर्व जॉब अपडेट्स अद्ययावत आहेत</string>
+    <string name="clear_search_desc">शोध पुसा</string>
+    <string name="search_toggle_desc">शोधा</string>
+</resources>
